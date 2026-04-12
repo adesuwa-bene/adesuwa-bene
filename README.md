@@ -1,44 +1,39 @@
-<div align="center">
+div align="center">
 
 <!-- Animated header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a2a,100:2ea043&height=120&section=header&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,50:0d3b2e,100:1a6b3a&height=120&section=header&animation=fadeIn"/>
 
 # Benedicta Adesuwa Imasuen
-### Data Mining & ETL Specialist · Web Scraping Expert · AI Automation
+### GIS Analyst · Environmental Data Specialist · Geospatial Automation
 
-<!-- Uncomment when Upwork profile is ready
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benedicta-imasuen)
--->
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:b.a.imasuen@gmail.com)
-<!-- Uncomment when Upwork profile is ready
-[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/your-profile-link)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benedicta-imasuen)
 
 </div>
 
 ---
 
-## 👩🏽‍💻 About Me
+## 🌍 About Me
 
-Results-driven **Data Mining & ETL Specialist** with 2+ years building end-to-end web scraping pipelines, processing large-scale datasets, and delivering clean, structured outputs.
+Results-driven **GIS Analyst & Environmental Data Specialist** with 2+ years building geospatial data pipelines, analysing environmental datasets, and delivering actionable spatial insights.
 
-- 🕷️ Expert in Python-based scraping — **BeautifulSoup, Selenium, Playwright**
-- ⚡ Deep experience with **JavaScript-rendered content**, AJAX pagination, infinite scroll & dynamic site architectures
-- 🤖 Integrates **LLMs & AI frameworks** to automate data validation and cleaning workflows
-- 📦 Delivers structured outputs in **CSV, JSON, Google Sheets** — always clean, always verified
-- 🌍 Remote-first, self-directed, rigorous about data quality
+- 🗺️ Proficient in **QGIS, ArcGIS Pro, and Google Earth Engine** for spatial analysis and cartographic output
+- 🌿 Deep experience with **environmental monitoring**, land use/land cover change analysis, and remote sensing workflows
+- 🤖 Integrates **Python & AI tools** to automate geospatial data processing and validation
+- 📦 Delivers structured outputs in **GeoJSON, Shapefile, GeoTIFF, CSV** — always clean, always verified
+- 🌱 Remote-first, self-directed, passionate about data-driven environmental solutions
 
 ---
 
 ## 🛠️ Tech Stack
 
 ```python
-scraping_tools  = ["BeautifulSoup", "Selenium", "Playwright", "Scrapy", "Apify", "requests"]
-dynamic_sites   = ["AJAX handling", "XHR interception", "Infinite scroll", "Headless browsers"]
-data_processing = ["Pandas", "NumPy", "ETL pipeline design", "Deduplication", "Normalization"]
-ai_llms         = ["OpenRouter API", "LLM-powered cleaning", "Prompt engineering"]
-output_formats  = ["CSV", "JSON", "Google Sheets API", "Relational datasets"]
-dev_tooling     = ["Python", "Git", "VS Code", "Anaconda", "Proxy rotation"]
+gis_platforms    = ["QGIS", "ArcGIS Pro", "Google Earth Engine", "GRASS GIS"]
+remote_sensing   = ["Sentinel-2", "Landsat", "NDVI Analysis", "Land Cover Classification", "SAR"]
+spatial_python   = ["GeoPandas", "Shapely", "Rasterio", "Fiona", "Folium", "PyProj"]
+env_analysis     = ["Watershed modelling", "Terrain analysis", "Habitat mapping", "Climate data"]
+data_formats     = ["GeoJSON", "Shapefile", "GeoTIFF", "NetCDF", "CSV", "KML"]
+dev_tooling      = ["Python", "R (sf, terra)", "Git", "Jupyter", "PostGIS", "GDAL/OGR"]
 ```
 
 ---
@@ -47,58 +42,37 @@ dev_tooling     = ["Python", "Git", "VS Code", "Anaconda", "Proxy rotation"]
 
 | Project | Description | Stack |
 |---|---|---|
-| 🛒 [Multi-Level E-Commerce Scraper](#) | Modular 12-file scraper for product catalog sites — handles pagination, variant extraction & price normalization | Python, BeautifulSoup, Pandas |
-| 💼 [Dynamic JS / AJAX Job Board Scraper](#) | Intercepts XHR requests on JavaScript-heavy job boards to extract live listings with full metadata | Playwright, Python |
-| 🤖 [LLM Data Cleaning Pipeline](#) | Auto-standardizes messy scraped datasets using prompt-engineered normalization & anomaly flagging | OpenRouter API, Python |
-| 🌐 [Proxy-Rotating Regional Business Scraper](#) | Rotates residential proxies across geo-targeted directories with batching & failure monitoring | Python, Selenium |
-| 🗂️ [Wayback Machine Archival Extractor](#) | Retrieves & parses historical snapshots from the Internet Archive for longitudinal data analysis | Python, requests |
+| 🌿 [LULC Change Detection Pipeline](#) | Automated land use/land cover change analysis across multi-year Landsat/Sentinel imagery | Google Earth Engine, Python |
+| 🌊 [Watershed & Flood Risk Modeller](#) | DEM-based hydrological analysis for flood-prone catchment delineation and risk mapping | QGIS, GRASS GIS, GeoPandas |
+| 🌡️ [Urban Heat Island Mapper](#) | Extracts and visualises LST anomalies across urban areas using thermal infrared imagery | Rasterio, Folium, Pandas |
+| 🌳 [Vegetation Health Monitor](#) | Automated NDVI/EVI time-series extraction and anomaly detection for large area coverage | Google Earth Engine, Python |
+| 🗂️ [Environmental Data ETL Pipeline](#) | Ingests, reprojects, cleans and merges multi-source spatial datasets into unified geodatabases | GDAL, GeoPandas, PostGIS |
 
 ---
 
-<!-- Uncomment GitHub Stats when contribution activity looks healthy
-## 📊 GitHub Stats
+## 📊 Areas of Expertise
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adesuwa-bene&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=2ea043&icon_color=2ea043&text_color=c9d1d9)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adesuwa-bene&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=2ea043&text_color=c9d1d9)
-
-</div>
-
----
--->
+```
+🌍 Spatial Analysis & Cartography        ████████████████████  Expert
+🛰️ Remote Sensing & Image Processing     ███████████████░░░░░  Advanced
+🐍 Python Geospatial Automation          ███████████████████░  Advanced
+🌿 Environmental Monitoring & Modelling  ██████████████░░░░░░  Proficient
+🗄️ Spatial Databases (PostGIS)           ████████████░░░░░░░░  Proficient
+```
 
 ---
 
 ## 🤝 Let's Work Together
 
 I'm available for freelance projects involving:
-- Large-scale web scraping & data extraction
-- ETL pipeline design & automation
-- AI-powered data cleaning & normalization
-- Dynamic JavaScript site scraping
+- Geospatial data processing & spatial analysis
+- Remote sensing & environmental monitoring
+- GIS automation & ETL pipeline design
+- Land use mapping, habitat analysis & terrain modelling
+- Custom map production & cartographic design
 
 📩 **b.a.imasuen@gmail.com**
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea043,50:1a3a2a,100:0d1117&height=80&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a6b3a,50:0d3b2e,100:0a1628&height=80&section=footer"/>
 </div>
-
-
-## Hi there 👋
-
-<!--
-**adesuwa-bene/adesuwa-bene** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
